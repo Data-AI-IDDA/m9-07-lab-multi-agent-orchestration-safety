@@ -1,0 +1,32 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ADK / runtime local session & artifact files
+*.db
+*.sqlite
+*.sqlite3
+.adk/
+adk.log
+
+# Editor / OS caches
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
